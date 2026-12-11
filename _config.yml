@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Sarra Bouhenni, PhD
-title: Head of R&amp;D | Real-Time ML &amp; Distributed Systems
+title: Head of R&D | Real-Time ML & Distributed Systems
 address: Bordeaux, France
 
 # Dark Mode (true/false/never)
@@ -23,9 +23,9 @@ orcid_username: 0000-0002-1091-3909
 # About Section
 about_profile_image: images/profile-min.png
 about_content: |
-  Head of R&amp;D and Computer Science PhD specializing in ultra-low-latency streaming machine learning, distributed systems, and high-throughput production architectures. 
+  Head of R&D and Computer Science PhD specializing in ultra-low-latency streaming machine learning, distributed systems, and high-throughput production architectures. 
   Experienced in leading core engineering teams (5+ engineers) to design, optimize, and ship zero-storage real-time ML pipelines delivering sub-millisecond inference and on-the-fly online training without batching or dataset collection.
-  Core stack: &lt;mark&gt;Java&lt;/mark&gt;, &lt;mark&gt;Scala&lt;/mark&gt;, &lt;mark&gt;C++&lt;/mark&gt;, &lt;mark&gt;Python&lt;/mark&gt;, &lt;mark&gt;Mechanical Sympathy&lt;/mark&gt;, &lt;mark&gt;Earthly&lt;/mark&gt;, and &lt;mark&gt;SaltStack&lt;/mark&gt;.
+  Core stack: Java; Scala;C++;Python;Mechanical Sympathy; Earthly; and SaltStack.
 
 content:
   - title: Experience
