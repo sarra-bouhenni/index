@@ -62,7 +62,7 @@ content:
         description: |
           Conducted research on large-scale distributed algorithms and parallel data processing engines across multi-node clusters.
           - Designed and evaluated distributed algorithms for high-throughput parallel data processing platforms, managing cluster deployment and performance benchmarking.
-          - Delivered postgraduate courses on `Big Data - Scala` (functional programming, parallel collections, and distributed data processing) and distributed processing frameworks.
+          - Delivered postgraduate courses on Big Data - Scala (functional programming, parallel collections, and distributed data processing) and distributed processing frameworks.
 
       - layout: left
         title: Yassir
