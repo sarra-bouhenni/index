@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Sarra Bouhenni, PhD
-title: Head of R&D | Real-Time ML & Distributed Systems
+title: R&D Team Lead | Real-Time ML & Distributed Systems
 address: Bordeaux, France
 
 # Dark Mode (true/false/never)
@@ -23,9 +23,9 @@ orcid_username: 0000-0002-1091-3909
 # About Section
 about_profile_image: images/profile-min.png
 about_content: |
-  Head of R&D and Computer Science PhD specializing in ultra-low-latency streaming machine learning, distributed systems, and high-throughput production architectures. 
+  R&D Team Lead and Computer Science PhD specializing in ultra-low-latency streaming machine learning, distributed systems, and high-throughput production architectures. 
   Experienced in leading core engineering teams (5+ engineers) to design, optimize, and ship zero-storage real-time ML pipelines delivering sub-millisecond inference and on-the-fly online training without batching or dataset collection.
-  Core stack: Java; Scala;C++;Python;Mechanical Sympathy; Earthly; and SaltStack.
+  Core stack: <mark>Java</mark>, <mark>Scala</mark>, <mark>C++</mark>, <mark>Akka</mark>, <mark>Aeron</mark>, <mark>Agrona</mark>, <mark>SBE</mark>, <mark>LMDB</mark>, <mark>Earthly</mark>, and <mark>SaltStack</mark>.
 
 content:
   - title: Experience
@@ -34,35 +34,35 @@ content:
       - layout: left
         title: Ubiquity.AI
         link: https://ubiquity.ai
-        sub_title: Head of R&amp;D
+        sub_title: R&D Team Lead
         caption: May 2026 - Present
         description: |
-          Lead the core R&amp;D engineering organization, owning technical strategy, system architecture, and end-to-end delivery of real-time machine learning decisioning platforms.
-          - Architect and ship highly scalable, zero-storage streaming ML pipelines engineered to run ultra-fast models over high-throughput data streams with minimal latency.
-          - Spearhead low-level performance engineering—leveraging multithreading, mechanical sympathy principles, and JVM/native optimizations in Java, Scala, and C++—to achieve sub-millisecond inference and on-the-fly online model training without batching or dataset collection.
-          - Oversee automated cluster provisioning, reproducible builds, and production deployment pipelines for distributed ML model hosting using Earthly, SaltStack, and Ubuntu Linux.
+          Lead the core R&D engineering organization (5 engineers), owning technical strategy, system architecture, and end-to-end delivery of real-time machine learning decisioning platforms.
+          - Architect and ship highly scalable, zero-storage streaming ML pipelines engineered with Akka, Aeron, and Simple Binary Encoding (SBE) to run ultra-fast models over high-throughput data streams with minimal latency.
+          - Spearhead low-level performance engineering—leveraging multithreading, mechanical sympathy principles, off-heap memory (Agrona, LMDB), and JVM/native optimizations in Java, Scala, and C++—to achieve sub-millisecond inference and on-the-fly online model training without batching or dataset collection.
+          - Oversee automated cluster provisioning, reproducible builds, and production deployment pipelines for distributed ML model hosting using sbt, Earthly, SaltStack, and Ubuntu Linux.
           - Direct applied research in distributed systems and distributed ML pipelines to maximize ad-decisioning ROI and throughput at scale.
 
       - layout: left
         title: Ubiquity.AI
         link: https://ubiquity.ai
-        sub_title: Realtime ML Researcher
+        sub_title: Realtime ML Researcher & Engineer
         caption: July 2022 - May 2026
         description: |
-          Designed and productionized large-scale parallel and distributed machine learning algorithms for real-time streaming data on Ubiquity.AI's Decision-as-a-Service platform.
+          Designed and productionized large-scale parallel and distributed machine learning algorithms on Akka and Aeron for real-time streaming data on Ubiquity.AI's Decision-as-a-Service platform.
           - Built and scaled online learning algorithms capable of continuous, stateless training and real-time inference on live event streams, eliminating storage bottlenecks and offline batch retraining cycles.
-          - Optimized critical execution paths for CPU cache locality, lock-free concurrency, and memory efficiency to meet strict sub-millisecond SLA requirements.
-          - Automated multi-node cluster orchestration and deterministic build workflows across Ubuntu servers using SaltStack and Earthly.
+          - Optimized critical execution paths using Agrona, SBE, and LMDB for CPU cache locality, zero-allocation messaging, and memory efficiency to meet strict sub-millisecond SLA requirements.
+          - Automated multi-node cluster orchestration and deterministic build workflows across Ubuntu servers using sbt, SaltStack, and Earthly.
 
       - layout: left
         title: CERIST Research Center
         link: www.cerist.dz
-        sub_title: Research Associate &amp; Graduate Teaching Assistant
+        sub_title: Research Associate & Graduate Teaching Assistant
         caption: June 2019 - June 2022
         description: |
           Conducted research on large-scale distributed algorithms and parallel data processing engines across multi-node clusters.
           - Designed and evaluated distributed algorithms for high-throughput parallel data processing platforms, managing cluster deployment and performance benchmarking.
-          - Delivered postgraduate courses on Big Data - Scala (functional programming, parallel collections, and distributed data processing) and distributed processing frameworks.
+          - Delivered postgraduate courses on `Big Data - Scala` (functional programming, parallel collections, and distributed data processing) and distributed processing frameworks.
 
       - layout: left
         title: Yassir
@@ -101,13 +101,13 @@ content:
   - title: Technical Experience
     layout: text
     content: |
-      - **Systems &amp; Low-Level Performance Engineering**
+      - **Systems & Low-Level Performance Engineering**
           * **Core Languages:** Java, Scala, C++, Python — production development focused on low-latency execution, functional concurrency, and high-throughput streaming engines.
-          * **Hardware-Aware Optimization:** Multithreading, lock-free data structures, memory layout optimization, and mechanical sympathy development to achieve sub-millisecond inference and zero-batch on-the-fly training.
-      - **Distributed ML &amp; Streaming Pipelines**
-          * **Streaming Architectures:** Zero-storage real-time ML pipelines, online/incremental learning, distributed systems research, Apache Kafka, and Apache Spark.
-      - **Infrastructure, Automation &amp; OS**
-          * **Cluster Provisioning &amp; CI/CD:** Automated multi-node ML cluster deployment, configuration management, and reproducible builds using **Earthly**, **SaltStack**, Docker, Kubernetes, and **Ubuntu Linux**.
+          * **Hardware-Aware Optimization:** Multithreading, lock-free data structures, off-heap memory & zero-allocation messaging (**Agrona**, **Simple Binary Encoding (SBE)**, **LMDB**), and mechanical sympathy development to achieve sub-millisecond inference and zero-batch on-the-fly training.
+      - **Distributed ML & Streaming Architectures**
+          * **Low-Latency Messaging & Streaming:** **Aeron**, **Akka**, zero-storage real-time ML pipelines, online/incremental learning, distributed systems research, and Apache Spark.
+      - **Build, Cluster Automation & OS**
+          * **Tooling & Infrastructure:** **sbt**, reproducible builds with **Earthly**, cluster provisioning and configuration management with **SaltStack**, and **Ubuntu Linux**.
 
   - title: Spoken Languages
     layout: text
