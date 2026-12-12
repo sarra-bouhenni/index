@@ -37,7 +37,7 @@ content:
         sub_title: Head of R&amp;D
         caption: May 2026 - Present
         description: |
-          Lead the core R&amp;D engineering organization (5 engineers), owning technical strategy, system architecture, and end-to-end delivery of real-time machine learning decisioning platforms.
+          Lead the core R&amp;D engineering organization, owning technical strategy, system architecture, and end-to-end delivery of real-time machine learning decisioning platforms.
           - Architect and ship highly scalable, zero-storage streaming ML pipelines engineered to run ultra-fast models over high-throughput data streams with minimal latency.
           - Spearhead low-level performance engineering—leveraging multithreading, mechanical sympathy principles, and JVM/native optimizations in Java, Scala, and C++—to achieve sub-millisecond inference and on-the-fly online model training without batching or dataset collection.
           - Oversee automated cluster provisioning, reproducible builds, and production deployment pipelines for distributed ML model hosting using Earthly, SaltStack, and Ubuntu Linux.
@@ -46,7 +46,7 @@ content:
       - layout: left
         title: Ubiquity.AI
         link: https://ubiquity.ai
-        sub_title: Realtime ML Researcher &amp; Core Engineering Manager
+        sub_title: Realtime ML Researcher
         caption: July 2022 - May 2026
         description: |
           Designed and productionized large-scale parallel and distributed machine learning algorithms for real-time streaming data on Ubiquity.AI's Decision-as-a-Service platform.
